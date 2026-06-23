@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment & secrets
+.env
+.env.local
+*.pem
+
+# Data (MAESTRO is large; download at runtime)
+data/*
+!data/.gitkeep
+maestro-v2.0.0/
+maestro-v2.0.0-midi.zip
+**/maestro-v2.0.0/
+
+# Model checkpoints & generated outputs
+*.pt
+*.pth
+*.ckpt
+outputs/*
+!outputs/.gitkeep
+generated_*.mid
+generated_mood_music*.mid
+training_loss.png
+*_metrics_*.png
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Hugging Face cache (Phi-2 weights)
+.cache/
+huggingface/
+
+# Colab / temp
+sample_data/
+/content/
